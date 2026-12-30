@@ -1,0 +1,7 @@
+﻿Period,Rule,Target,Both,Either,Changed add,Changed sub,Gain add,Gain sub,Delta add,Delta sub
+B,Free,–,61,132,121,150,5,17,-3,-9
+B,Equal,182,47,102,NA,NA,NA,NA,NA,NA
+B,Reduced,172,46,96,172,172,3,20,-4,1
+J,Free,–,129,234,242,297,9,-13,-7,12
+J,Equal,353,112,186,NA,NA,NA,NA,NA,NA
+J,Reduced,340,107,179,340,340,4,-25,-15,-27

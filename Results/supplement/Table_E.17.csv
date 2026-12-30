@@ -1,0 +1,17 @@
+﻿Cohort,Design,Free ranked,Free min,Free max,Free mean 100,Fixed ranked,Fixed min,Fixed max,Fixed mean 100
+Full,T10/G,9,1,31,16.0,8,1,28,14.5
+Full,T10/S,9,1,32,16.4,8,1,29,14.9
+Full,T26/G,0,0,0,0.0,0,0,0,0.0
+Full,T26/S,0,0,0,0.0,0,0,0,0.0
+Full,V10/G,17,3,60,31.4,14,3,53,27.9
+Full,V10/S,9,0,51,25.4,8,0,47,23.4
+Full,V26/G,1,0,1,0.5,1,0,1,0.5
+Full,V26/S,0,0,2,1.0,0,0,2,1.0
+Retained,T10/G,24,3,54,28.9,18,2,46,24.5
+Retained,T10/S,18,2,47,25.1,17,2,41,21.9
+Retained,T26/G,3,2,15,9.0,1,0,11,5.9
+Retained,T26/S,4,0,14,7.3,3,0,9,4.6
+Retained,V10/G,47,14,86,50.3,34,11,67,39.4
+Retained,V10/S,57,12,112,62.4,45,11,87,49.3
+Retained,V26/G,3,1,8,4.6,2,1,5,3.1
+Retained,V26/S,1,0,6,3.2,1,0,6,3.2

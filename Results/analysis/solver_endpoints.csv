@@ -1,0 +1,5 @@
+series,cases,optimal_status,call_by_5s,total_by_5s,minimum_path,minimum_at_limit,longer,no_path,dp_sum
+Initial,45,30,30,30,30,0,2,13,8405
+R1,45,35,35,35,36,1,2,7,8405
+R2,45,38,36,36,39,1,1,5,8405
+R3,45,32,32,32,34,2,1,10,8405

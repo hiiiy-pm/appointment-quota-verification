@@ -1,0 +1,7 @@
+spec,contrast,shared,each_only,first_only_cases,second_only_cases,net,exclusive_cases
+V10,LW-L,1414,613,329,142,187,471
+V10,W-L,1302,725,352,210,142,562
+V10,LW-W,1781,246,106,61,45,167
+V26,LW-L,1817,210,68,55,13,123
+V26,W-L,1771,256,73,75,-2,148
+V26,LW-W,1793,234,72,57,15,129

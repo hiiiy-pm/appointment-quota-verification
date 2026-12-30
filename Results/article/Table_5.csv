@@ -1,0 +1,7 @@
+Intake,From,To,Reachable,Lost,Costlier,Unchanged
+February,0,25,64,2,7,55
+February,25,50,62,11,5,46
+February,50,75,51,50,0,1
+October,0,25,66,0,3,63
+October,25,50,66,12,15,39
+October,50,75,54,53,0,1

@@ -1,0 +1,9 @@
+sample,spec,rule,seats,baseline_cases,LW_changed,LW_in,LW_out,LW_hits,W_changed,W_in,W_out,W_hits,jointly_omitted_students,jointly_omitted_cases,W_minus_LW_in,W_minus_LW_hits
+annual_A,V10,as_ranked,681,157,208,40,41,156,249,33,61,129,179,37,-7,-27
+annual_A,V10,matched_100,681,157,208,40,41,156,208,27,56,128,157,36,-13,-28
+annual_A,T10,as_ranked,681,222,200,47,47,222,288,60,87,195,174,43,13,-27
+annual_A,T10,matched_100,681,222,200,47,47,222,200,46,56,212,140,33,-1,-10
+annual_A,V26,as_ranked,681,253,187,42,54,241,313,54,97,210,158,46,12,-31
+annual_A,V26,matched_100,681,253,187,42,54,241,187,33,51,235,114,31,-9,-6
+annual_A,T26,as_ranked,681,235,204,53,40,248,300,63,72,226,169,33,10,-22
+annual_A,T26,matched_100,681,235,204,53,40,248,204,46,44,237,142,27,-7,-11

@@ -1,0 +1,280 @@
+workflow,output_path,repository_path,paper_table,data_rows
+both,article/Entrant_counts.csv,Results/analysis/detail/Entrant_counts.csv,,16
+both,article/Register_sensitivity.csv,Results/analysis/detail/Register_sensitivity.csv,,4
+both,article/Switch_counts.csv,Results/analysis/detail/Switch_counts.csv,,8
+both,article/Table_1.csv,Results/article/Table_1.csv,Table 1,6
+both,article/Table_2.csv,Results/article/Table_2.csv,Table 2,4
+both,article/Table_3.csv,Results/article/Table_3.csv,Table 3,4
+both,article/Table_4.csv,Results/article/Table_4.csv,Table 4,8
+both,article/Table_5.csv,Results/article/Table_5.csv,Table 5,6
+both,article/Table_6.csv,Results/article/Table_6.csv,Table 6,3
+both,article/Table_7.csv,Results/article/Table_7.csv,Table 7,8
+both,article/Table_8.csv,Results/article/Table_8.csv,Table 8,5
+both,Figure_1.csv,Results/analysis/Figure_1.csv,,8
+both,Figure_1_bookings.csv,Results/analysis/Figure_1_bookings.csv,,4
+both,Figure_2.csv,Results/analysis/Figure_2.csv,,16
+both,Figure_3.csv,Results/analysis/Figure_3.csv,,176
+both,Figure_T1.csv,Results/analysis/Figure_T1.csv,,96
+both,all_contrasts.csv,Results/analysis/all_contrasts.csv,,690
+both,all_offer_bands.csv,Results/analysis/all_offer_bands.csv,,746
+both,audit_times.csv,Results/analysis/audit_times.csv,,2
+both,balanced_order.csv,Results/analysis/balanced_order.csv,,35
+both,band_exclusion.csv,Results/analysis/band_exclusion.csv,,12
+both,before_protection.csv,Results/analysis/before_protection.csv,,16
+both,booking_summary.csv,Results/analysis/booking_summary.csv,,8
+both,bound_checks.csv,Results/analysis/bound_checks.csv,,1
+both,bounds.csv,Research_Code/Analysis/results/bounds.csv,,16
+both,budget_comparison.csv,Results/analysis/budget_comparison.csv,,14
+both,budget_trials.csv,Results/analysis/budget_trials.csv,,6
+both,capacity_reversals.csv,Results/analysis/capacity_reversals.csv,,16
+both,case_overlap.csv,Research_Code/Analysis/frontier/case_overlap.csv,,2
+both,cells.csv,Research_Code/Analysis/results/cells.csv,,16
+both,certificates.csv,Results/analysis/certificates.csv,,4
+both,choice_by_frame.csv,Results/analysis/choice_by_frame.csv,,8
+both,choice_by_intake.csv,Results/analysis/choice_by_intake.csv,,4
+both,choice_by_quota.csv,Results/analysis/choice_by_quota.csv,,16
+both,choice_by_quota_intake.csv,Results/analysis/choice_by_quota_intake.csv,,28
+both,component_gaps.csv,Results/analysis/component_gaps.csv,,20
+both,continuity_bounds.csv,Results/analysis/continuity_bounds.csv,,16
+both,core_sensitivity.csv,Results/analysis/core_sensitivity.csv,,8
+both,decisions.csv,Results/analysis/decisions.csv,,336
+both,decomposition.csv,Results/analysis/decomposition.csv,,16
+both,early_order.csv,Results/analysis/early_order.csv,,3
+both,entrant_sensitivity.csv,Results/analysis/entrant_sensitivity.csv,,6
+both,entrants.csv,Research_Code/Analysis/results/entrants.csv,,16
+both,envelopes.csv,Results/analysis/envelopes.csv,,128
+both,exchange.csv,Results/analysis/exchange.csv,,336
+both,exclusive.csv,Results/analysis/exclusive.csv,,16
+both,external_checked.csv,Results/analysis/external_checked.csv,,2
+both,external_identification.csv,Results/analysis/external_identification.csv,,2
+both,field/annual.csv,Research_Code/Analysis/field/annual.csv,,18
+both,field/annual_fit.csv,Research_Code/Analysis/field/annual_fit.csv,,4
+both,field/checks.csv,Research_Code/Analysis/field/checks.csv,,325
+both,field/cohort.csv,Research_Code/Analysis/field/cohort.csv,,2
+both,field/corners.csv,Research_Code/Analysis/field/corners.csv,,40
+both,field/directions.csv,Research_Code/Analysis/field/directions.csv,,10
+both,field/enumeration.csv,Research_Code/Analysis/field/enumeration.csv,,5
+both,field/forecasts.csv,Research_Code/Analysis/field/forecasts.csv,,72
+both,field/linkage.csv,Research_Code/Analysis/field/linkage.csv,,4
+both,field/paired_loss.csv,Research_Code/Analysis/field/paired_loss.csv,,4
+both,field/policies.csv,Research_Code/Analysis/field/policies.csv,,28
+both,field/tie_keys.csv,Research_Code/Analysis/field/tie_keys.csv,,400
+both,field/transfer.csv,Research_Code/Analysis/field/transfer.csv,,16
+both,field/windows.csv,Research_Code/Analysis/field/windows.csv,,8
+both,field/years.csv,Research_Code/Analysis/field/years.csv,,3
+both,field_pairs.csv,Results/analysis/field_pairs.csv,,8
+both,frontier/case_overlap.csv,Research_Code/Analysis/frontier/case_overlap.csv,,2
+both,frontier/checks.csv,Research_Code/Analysis/frontier/checks.csv,,35200
+both,frontier/exit_caps.csv,Research_Code/Analysis/frontier/exit_caps.csv,,59
+both,grid_endpoints.csv,Results/analysis/grid_endpoints.csv,,6
+both,history_checked.csv,Results/analysis/history_checked.csv,,48
+both,inverted.csv,Results/analysis/inverted.csv,,268
+both,joint/bounds.csv,Research_Code/Analysis/joint/bounds.csv,,20
+both,joint/checks.csv,Research_Code/Analysis/joint/checks.csv,,9600
+both,joint/coverage.csv,Research_Code/Analysis/joint/coverage.csv,,12
+both,joint/distance.csv,Research_Code/Analysis/joint/distance.csv,,18
+both,joint/enumeration.csv,Research_Code/Analysis/joint/enumeration.csv,,4
+both,joint/lotteries.csv,Research_Code/Analysis/joint/lotteries.csv,,1300
+both,joint/mask.csv,Research_Code/Analysis/joint/mask.csv,,1600
+both,joint/models.csv,Research_Code/Analysis/joint/models.csv,,26
+both,joint/orders.csv,Research_Code/Analysis/joint/orders.csv,,64000
+both,joint/risk.csv,Research_Code/Analysis/joint/risk.csv,,40
+both,joint_exchange.csv,Results/analysis/joint_exchange.csv,,32
+both,joint_omissions.csv,Results/analysis/joint_omissions.csv,,6
+both,later_checked.csv,Results/analysis/later_checked.csv,,4
+both,leader_and_offers.csv,Results/analysis/leader_and_offers.csv,,32
+both,leader_transitions.csv,Results/analysis/leader_transitions.csv,,4
+both,limit_profile.csv,Results/analysis/limit_profile.csv,,20
+both,linked_checks.csv,Research_Code/Analysis/validation/linked_checks.csv,,32
+both,local_bookings.csv,Results/analysis/local_bookings.csv,,32
+both,matched_systems.csv,Results/analysis/matched_systems.csv,,45
+both,method_stability.csv,Results/analysis/method_stability.csv,,33
+both,minima.csv,Results/analysis/minima.csv,,33
+both,minimum_contrasts.csv,Results/analysis/minimum_contrasts.csv,,96
+both,missed_offer_percentages.csv,Results/analysis/missed_offer_percentages.csv,,2
+both,offer_limits.csv,Results/analysis/offer_limits.csv,,18
+both,offer_order.csv,Results/analysis/offer_order.csv,,32
+both,order_balance.csv,Results/analysis/order_balance.csv,,16
+both,order_blocks.csv,Results/analysis/order_blocks.csv,,20
+both,order_by_offset.csv,Results/analysis/order_by_offset.csv,,28
+both,order_checks.csv,Results/analysis/order_checks.csv,,4
+both,order_effects.csv,Results/analysis/order_effects.csv,,3
+both,order_means.csv,Results/analysis/order_means.csv,,8
+both,order_totals.csv,Results/analysis/order_totals.csv,,4
+both,overlap_reference.csv,Results/analysis/overlap_reference.csv,,16
+both,paired_checks.csv,Results/analysis/paired_checks.csv,,32
+both,paired_contrasts.csv,Results/analysis/paired_contrasts.csv,,83
+both,paired_intervals.csv,Results/analysis/paired_intervals.csv,,60
+both,paired_rank_changes.csv,Results/analysis/paired_rank_changes.csv,,16
+both,path_coverage.csv,Results/analysis/path_coverage.csv,,3
+both,performance_order.csv,Results/analysis/performance_order.csv,,165
+both,policy_contrasts.csv,Research_Code/Analysis/stress/policy_contrasts.csv,,40
+both,priority_sensitivity.csv,Results/analysis/priority_sensitivity.csv,,64
+both,protected_options.csv,Results/analysis/protected_options.csv,,56
+both,protection_pairs.csv,Results/analysis/protection_pairs.csv,,112
+both,quota_sensitivity.csv,Results/analysis/quota_sensitivity.csv,,60
+both,quota_windows.csv,Results/analysis/quota_windows.csv,,6
+both,rank_bands.csv,Results/analysis/rank_bands.csv,,336
+both,register_sensitivity.csv,Results/analysis/register_sensitivity.csv,,792
+both,repeat/balanced_order.csv,Results/analysis/repeat/balanced_order.csv,,35
+both,repeat/budget_trials.csv,Results/analysis/repeat/budget_trials.csv,,6
+both,replication_minima.csv,Results/analysis/replication_minima.csv,,33
+both,representations.csv,Results/analysis/representations.csv,,5
+both,restorations.csv,Results/analysis/restorations.csv,,16
+both,review_capacity.csv,Results/analysis/review_capacity.csv,,4
+both,review_outcomes.csv,Results/analysis/review_outcomes.csv,,560
+both,review_ranges.csv,Results/analysis/review_ranges.csv,,20
+both,route_summary.csv,Results/analysis/route_summary.csv,,6
+both,scale_check.csv,Results/analysis/scale_check.csv,,45
+both,series_contrasts.csv,Results/analysis/series_contrasts.csv,,1104
+both,solver_endpoints.csv,Results/analysis/solver_endpoints.csv,,4
+both,solver_series.csv,Results/analysis/solver_series.csv,,180
+both,stability.csv,Results/analysis/stability.csv,,33
+both,stage_times.csv,Results/analysis/stage_times.csv,,28
+both,staged.csv,Results/analysis/staged.csv,,16
+both,stopping.csv,Results/analysis/stopping.csv,,4
+both,strata.csv,Results/analysis/strata.csv,,16
+both,stream_contrasts.csv,Results/analysis/stream_contrasts.csv,,88
+both,stream_summary.csv,Results/analysis/stream_summary.csv,,42
+both,supplement_checks.csv,Results/analysis/supplement_checks.csv,,10
+both,tables/Table_1.csv,Results/analysis/detail/Entrant_counts.csv,,16
+both,tables/Table_2.csv,Results/analysis/offer_margins.csv,,3
+both,tables/Table_3.csv,Results/article/Table_8.csv,,5
+both,tables/Table_4.csv,Results/analysis/detail/Switch_counts.csv,,8
+both,tables/Table_A1.csv,Results/supplement/Table_C.1.csv,Table C.1,5
+both,tables/Table_A2.csv,Results/supplement/Table_C.2.csv,Table C.2,10
+both,tables/Table_B1.csv,Results/supplement/Table_C.3.csv,Table C.3,12
+both,tables/Table_C1.csv,Results/supplement/Table_C.4.csv,Table C.4,4
+both,tables/Table_C2.csv,Results/supplement/Table_C.5.csv,Table C.5,16
+both,tables/Table_C3.csv,Results/supplement/Table_C.6.csv,Table C.6,4
+both,tables/Table_C4.csv,Results/supplement/Table_C.7.csv,Table C.7,9
+both,tables/Table_E1.csv,Results/supplement/Table_C.8.csv,Table C.8,12
+both,tables/Table_F1.csv,Results/supplement/Table_C.9.csv,Table C.9,6
+both,tables/Table_G1.csv,Results/supplement/Table_C.10.csv,Table C.10,16
+both,tables/Table_G2.csv,Results/supplement/Table_C.11.csv,Table C.11,12
+both,tables/Table_G3.csv,Results/supplement/Table_C.12.csv,Table C.12,9
+both,tables/Table_H1.csv,Results/supplement/Table_D.1.csv,Table D.1,16
+both,tables/Table_I1.csv,Results/supplement/Table_D.2.csv,Table D.2,16
+both,tables/Table_I2.csv,Results/supplement/Table_D.3.csv,Table D.3,16
+both,tables/Table_I3.csv,Results/supplement/Table_D.4.csv,Table D.4,16
+both,tables/Table_J1.csv,Results/supplement/Table_D.5.csv,Table D.5,6
+both,tables/Table_J2.csv,Results/supplement/Table_D.6.csv,Table D.6,6
+both,tables/Table_J3.csv,Results/supplement/Table_D.7.csv,Table D.7,6
+both,tables/Table_J4.csv,Results/supplement/Table_D.8.csv,Table D.8,3
+both,tables/Table_K1.csv,Results/supplement/Table_D.9.csv,Table D.9,12
+both,tables/Table_K2.csv,Results/supplement/Table_D.10.csv,Table D.10,4
+both,tables/Table_K3.csv,Results/supplement/Table_D.11.csv,Table D.11,16
+both,tables/Table_L1.csv,Results/supplement/Table_D.13.csv,Table D.13,16
+both,tables/Table_M1.csv,Results/supplement/Table_D.14.csv,Table D.14,16
+both,tables/Table_M2.csv,Results/supplement/Table_D.15.csv,Table D.15,16
+both,tables/Table_M3.csv,Results/supplement/Table_D.16.csv,Table D.16,16
+both,tables/Table_N1.csv,Results/supplement/Table_F.1.csv,Table F.1,6
+both,tables/Table_N2.csv,Results/supplement/Table_F.2.csv,Table F.2,4
+both,tables/Table_O1.csv,Results/supplement/Table_F.3.csv,Table F.3,2
+both,tables/Table_O2.csv,Results/supplement/Table_F.4.csv,Table F.4,6
+both,tables/Table_O3.csv,Results/supplement/Table_F.5.csv,Table F.5,4
+both,tables/Table_O4.csv,Results/supplement/Table_F.6.csv,Table F.6,12
+both,tables/Table_O5.csv,Results/supplement/Table_F.7.csv,Table F.7,3
+both,tables/Table_O6.csv,Results/supplement/Table_F.8.csv,Table F.8,3
+both,tables/Table_O7.csv,Results/supplement/Table_F.9.csv,Table F.9,6
+both,tables/Table_P1.csv,Results/supplement/Table_E.1.csv,Table E.1,16
+both,tables/Table_P2.csv,Results/supplement/Table_E.2.csv,Table E.2,16
+both,tables/Table_P3.csv,Results/supplement/Table_E.3.csv,Table E.3,4
+both,tables/Table_P4.csv,Results/supplement/Table_E.4.csv,Table E.4,16
+both,tables/Table_P5.csv,Results/supplement/Table_E.5.csv,Table E.5,16
+both,tables/Table_P6.csv,Results/supplement/Table_E.6.csv,Table E.6,4
+both,tables/Table_P7.csv,Results/supplement/Table_E.7.csv,Table E.7,16
+both,tables/Table_Q1.csv,Results/supplement/Table_E.8.csv,Table E.8,16
+both,tables/Table_Q2.csv,Results/supplement/Table_E.9.csv,Table E.9,4
+both,tables/Table_R1.csv,Results/supplement/Table_F.10.csv,Table F.10,6
+both,tables/Table_R2.csv,Results/supplement/Table_F.11.csv,Table F.11,16
+both,tables/Table_S1.csv,Results/supplement/Table_E.10.csv,Table E.10,16
+both,tables/Table_S2.csv,Results/supplement/Table_E.11.csv,Table E.11,8
+both,tables/Table_S3.csv,Results/supplement/Table_E.12.csv,Table E.12,8
+both,tables/Table_S4.csv,Results/supplement/Table_E.13.csv,Table E.13,39
+both,tables/Table_S5.csv,Results/supplement/Table_E.14.csv,Table E.14,24
+both,tables/Table_T1.csv,Results/supplement/Table_E.15.csv,Table E.15,28
+both,tables/Table_T2.csv,Results/supplement/Table_E.16.csv,Table E.16,16
+both,tables/Table_T3.csv,Results/supplement/Table_E.17.csv,Table E.17,16
+both,tables/Table_U1.csv,Results/supplement/Table_E.18.csv,Table E.18,16
+both,tables/Table_V1.csv,Results/supplement/Table_E.19.csv,Table E.19,16
+both,tables/Table_V2.csv,Results/supplement/Table_E.20.csv,Table E.20,12
+both,tables/Table_W1.csv,Results/supplement/Table_E.21.csv,Table E.21,4
+both,tables/Table_W2.csv,Results/supplement/Table_E.22.csv,Table E.22,16
+both,tables/Table_W3.csv,Results/supplement/Table_E.23.csv,Table E.23,8
+both,tables/Table_X1.csv,Results/supplement/Table_E.24.csv,Table E.24,16
+both,target_sweep.csv,Results/analysis/target_sweep.csv,,753
+both,timing_resolution.csv,Results/analysis/timing_resolution.csv,,33
+both,components/Entrant_counts.csv,Results/analysis/detail/Entrant_counts.csv,,16
+both,components/Register_sensitivity.csv,Results/analysis/detail/Register_sensitivity.csv,,4
+both,components/Switch_counts.csv,Results/analysis/detail/Switch_counts.csv,,8
+both,components/Table_1.csv,Research_Code/Analysis/workflow.csv,,4
+both,components/Table_2.csv,Results/analysis/offer_margins.csv,,3
+both,components/Table_3.csv,Results/article/Table_8.csv,,5
+both,components/Table_4.csv,Results/article/Table_2.csv,,4
+both,components/Table_5.csv,Results/article/Table_3.csv,,4
+both,components/Table_6.csv,Results/article/Table_4.csv,,8
+both,components/Table_7.csv,Results/article/Table_5.csv,,6
+both,components/Table_8.csv,Results/analysis/benchmark_series.csv,,18
+refit,historical/grid.csv,Research_Code/Analysis/historical/observed/grid.csv,,156
+refit,historical/lists.csv,Research_Code/Analysis/historical/observed/lists.csv,,8
+refit,historical/metrics.csv,Research_Code/Analysis/historical/observed/metrics.csv,,32
+refit,historical/models.csv,Results/refit/historical/models.csv,,12
+refit,models/context/calibration.csv,Research_Code/Analysis/results/context/calibration.csv,,12
+refit,models/context/coverage_adjusted.csv,Research_Code/Analysis/results/context/coverage_adjusted.csv,,11
+refit,models/context/coverage_by_year.csv,Research_Code/Analysis/results/context/coverage_by_year.csv,,12
+refit,models/context/degree_summary.csv,Research_Code/Analysis/results/context/degree_summary.csv,,1
+refit,models/context/list_changes.csv,Research_Code/Analysis/results/context/list_changes.csv,,6
+refit,models/context/outcome_groups.csv,Research_Code/Analysis/results/context/outcome_groups.csv,,12
+refit,models/context/outcomes.csv,Research_Code/Analysis/results/context/outcomes.csv,,2
+refit,models/context/predictor_manifest.csv,Research_Code/Analysis/results/context/predictor_manifest.csv,,79
+refit,models/context/privacy_increments.csv,Research_Code/Analysis/results/context/privacy_increments.csv,,3
+refit,models/context/privacy_matched.csv,Research_Code/Analysis/results/context/privacy_matched.csv,,9
+refit,models/context/privacy_pooled.csv,Research_Code/Analysis/results/context/privacy_pooled.csv,,9
+refit,models/context/risk_contrasts.csv,Research_Code/Analysis/results/context/risk_contrasts.csv,,24
+refit,models/continuity/continuity.csv,Research_Code/Analysis/results/three/continuity.csv,,16
+refit,models/direct/intervals.csv,Research_Code/Analysis/results/direct/intervals.csv,,96
+refit,models/direct/overlap.csv,Research_Code/Analysis/results/direct/overlap.csv,,48
+refit,models/direct/second_round.csv,Research_Code/Analysis/results/direct/second_round.csv,,48
+refit,models/monthly/membership.csv,Research_Code/Analysis/results/monthly/membership.csv,,16
+refit,models/monthly/ties.csv,Research_Code/Analysis/results/monthly/ties.csv,,16
+refit,models/rankings/comparisons.csv,Research_Code/Analysis/results/main/comparisons.csv,,672
+refit,models/rankings/fields.csv,Research_Code/Analysis/results/main/fields.csv,,178
+refit,models/rankings/folds.csv,Research_Code/Analysis/results/main/folds.csv,,220
+refit,models/rankings/lists.csv,Research_Code/Analysis/results/main/lists.csv,,1008
+refit,models/rankings/paired.csv,Research_Code/Analysis/results/main/paired.csv,,120
+refit,models/rankings/pairs.csv,Research_Code/Analysis/results/main/pairs.csv,,1080
+refit,models/rankings/performance.csv,Research_Code/Analysis/validation/performance.csv,,168
+refit,models/rankings/stability.csv,Research_Code/Analysis/results/main/stability.csv,,48
+refit,models/sensitivity/contrasts.csv,Research_Code/Analysis/results/sensitivity/contrasts.csv,,36
+refit,models/sensitivity/metrics.csv,Research_Code/Analysis/results/sensitivity/metrics.csv,,36
+refit,models/simultaneous/adjacent.csv,Research_Code/Analysis/results/simultaneous/adjacent.csv,,80
+refit,models/simultaneous/bands.csv,Research_Code/Analysis/results/simultaneous/bands.csv,,176
+refit,models/transfer/annual_A_contrasts.csv,Research_Code/Analysis/results/transfer/annual_A_contrasts.csv,,12
+refit,models/transfer/annual_A_membership.csv,Research_Code/Analysis/results/transfer/annual_A_membership.csv,,8
+refit,models/transfer/annual_A_metrics.csv,Research_Code/Analysis/results/transfer/annual_A_metrics.csv,,12
+refit,models/transfer/labels.csv,Research_Code/Analysis/results/transfer/labels.csv,,4
+refit,models/transfer/programme_contrasts.csv,Research_Code/Analysis/results/transfer/programme_contrasts.csv,,6
+refit,models/transfer/programme_membership.csv,Research_Code/Analysis/results/transfer/programme_membership.csv,,4
+refit,models/transfer/programme_metrics.csv,Research_Code/Analysis/results/transfer/programme_metrics.csv,,6
+refit,models/turnover/commitments.csv,Research_Code/Analysis/validation/commitments.csv,,112
+refit,models/turnover/intervals.csv,Research_Code/Analysis/results/turnover/intervals.csv,,80
+refit,models/turnover/matched.csv,Research_Code/Analysis/results/turnover/matched.csv,,48
+refit,models/turnover/policies.csv,Research_Code/Analysis/results/turnover/policies.csv,,560
+refit,models/window/cutoff_allocation.csv,Research_Code/Analysis/results/window/cutoff_allocation.csv,,4
+refit,models/window/cutoff_performance.csv,Research_Code/Analysis/results/window/cutoff_performance.csv,,8
+refit,ranks/boundaries.csv,Research_Code/Analysis/evidence/boundaries.csv,,251
+refit,ranks/calendar_grid.csv,Research_Code/Analysis/evidence/calendar_grid.csv,,1200
+refit,ranks/local_costs.csv,Research_Code/Analysis/evidence/local_costs.csv,,257
+refit,ranks/module_targets.csv,Research_Code/Analysis/evidence/module_targets.csv,,20
+refit,ranks/modules.csv,Research_Code/Analysis/evidence/modules.csv,,9
+refit,ranks/paths.csv,Research_Code/Analysis/evidence/paths.csv,,283
+refit,ranks/permissions.csv,Research_Code/Analysis/evidence/permissions.csv,,28
+refit,ranks/saturation.csv,Research_Code/Analysis/evidence/saturation.csv,,6
+refit,ranks/transfer_check.csv,Research_Code/Analysis/evidence/transfer_check.csv,,18
+refit,stress/point.csv,Research_Code/Analysis/validation/observed/point.csv,,24
+refit,stress/stress_all_G.csv,Results/refit/stress/stress_all_G.csv,,26
+refit,stress/stress_all_S.csv,Results/refit/stress/stress_all_S.csv,,26
+refit,stress/stress_refit_G.csv,Results/refit/stress/stress_refit_G.csv,,26
+refit,stress/stress_refit_S.csv,Results/refit/stress/stress_refit_S.csv,,26
+refit,stress/stress_results.csv,Research_Code/Analysis/stress/stress_results.csv,,104

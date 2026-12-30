@@ -1,0 +1,11 @@
+﻿Field group,Period or provenance,Use,Monthly analysis
+LMS activity (40),Sep–Dec counts,Yes,Yes
+Wi-Fi (5),Sep–Dec counts,Yes,Yes
+LMS coverage (8),Annual course denominator,Yes,No
+Entry and history (8),Earlier years or entry,Yes,T10 only
+V flags or T codes (2),Annual extract,Yes,T codes only
+Load (16),Annual extract,26 only,No
+Course leave dates,Through December,Cohort only,Cohort only
+Credits and later absence,Year-end and next file,Outcome only,Outcome only
+Study mode,Annual extract,Subgroups only,No
+Annual A code,Annual extract,Separate outcome,No

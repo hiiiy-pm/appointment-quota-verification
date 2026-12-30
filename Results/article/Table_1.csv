@@ -1,0 +1,7 @@
+Series,Set,Method,Cases,Paths,Setup,Solve,Extract,Replay
+Initial,All,DP,45,45,1.811,0.500,0.773,26.870
+Initial,All,IP,45,32,15.919,1057.531,0.591,15.532
+Initial,Joint,DP,30,30,0.941,0.132,0.413,8.737
+Initial,Joint,IP,30,30,9.319,179.237,0.502,10.278
+Initial,Limit,DP,15,15,7.574,7.349,4.106,666.141
+Initial,Limit,IP,15,2,97.685,5417.565,2.394,386.359

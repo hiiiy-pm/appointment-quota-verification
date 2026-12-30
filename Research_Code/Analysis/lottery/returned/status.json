@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "design": "booking_lottery",
+  "replay_match": true,
+  "rows": 12,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "sklearn": "1.7.2",
+  "scipy": "1.16.3"
+}

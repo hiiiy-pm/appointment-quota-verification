@@ -1,0 +1,7 @@
+omit_coverage,policy,size,sum
+False,all,32,32
+False,none,64,0
+False,partial,528,23
+True,all,16,16
+True,none,32,0
+True,partial,264,23

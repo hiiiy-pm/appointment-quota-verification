@@ -1,0 +1,5 @@
+sample,spec,rule,seats,baseline_cases,LW_changed,LW_in,LW_out,LW_hits,W_changed,W_in,W_out,W_hits,jointly_omitted_students,jointly_omitted_cases,W_minus_LW_in,W_minus_LW_hits
+programme,V10,as_ranked,2027,1165,613,329,142,1352,725,352,210,1307,532,112,23,-45
+programme,V10,matched_100,2027,1165,613,329,142,1352,613,325,167,1323,466,94,-4,-29
+programme,V26,as_ranked,2027,1449,210,68,55,1462,256,73,75,1447,150,37,5,-15
+programme,V26,matched_100,2027,1449,210,68,55,1462,210,59,63,1445,119,30,-9,-17

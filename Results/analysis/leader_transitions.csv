@@ -1,0 +1,5 @@
+Turnover,Partitions,Pairs,Same leader,Reversal,Tie broken,New tie
+Free,Reference,16,15,0,1,0
+Free,Shuffled,40,39,0,0,1
+Equal,Reference,16,15,1,0,0
+Equal,Shuffled,40,35,3,0,2

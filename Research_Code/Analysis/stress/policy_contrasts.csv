@@ -1,0 +1,41 @@
+Scenario,Group,Design,List,Flexible entrants,Fixed entrants,Shift,Flexible cases,Fixed cases,Difference
+Reference,Full/S,T10,LW,397,405,8,1353,1354,1
+Reference,Full/S,T10,W,459,405,-54,1351,1351,0
+Reference,Full/G,T10,LW,398,406,8,1367,1365,-2
+Reference,Full/G,T10,W,466,406,-60,1363,1363,0
+Reference,Full/S,T26,LW,196,196,0,1520,1520,0
+Reference,Full/S,T26,W,251,196,-55,1503,1503,0
+Reference,Full/G,T26,LW,192,192,0,1538,1538,0
+Reference,Full/G,T26,W,242,192,-50,1533,1540,7
+Reference,Full/S,V10,LW,653,658,5,1379,1379,0
+Reference,Full/S,V10,W,738,658,-80,1351,1362,11
+Reference,Full/G,V10,LW,632,647,15,1366,1366,0
+Reference,Full/G,V10,W,744,647,-97,1355,1360,5
+Reference,Full/S,V26,LW,161,161,0,1526,1526,0
+Reference,Full/S,V26,W,238,161,-77,1508,1513,5
+Reference,Full/G,V26,LW,176,176,0,1526,1526,0
+Reference,Full/G,V26,W,238,176,-62,1499,1515,16
+Reference,Retained/S,T10,LW,350,365,15,1009,1008,-1
+Reference,Retained/S,T10,W,420,365,-55,995,995,0
+Reference,Retained/G,T10,LW,341,362,21,1027,1025,-2
+Reference,Retained/G,T10,W,420,362,-58,991,1000,9
+Reference,Retained/S,T26,LW,245,247,2,1132,1131,-1
+Reference,Retained/S,T26,W,322,247,-75,1117,1123,6
+Reference,Retained/G,T26,LW,267,272,5,1125,1124,-1
+Reference,Retained/G,T26,W,343,272,-71,1105,1108,3
+Reference,Retained/S,V10,LW,529,571,42,960,960,0
+Reference,Retained/S,V10,W,674,571,-103,918,930,12
+Reference,Retained/G,V10,LW,522,561,39,971,957,-14
+Reference,Retained/G,V10,W,649,561,-88,944,949,5
+Reference,Retained/S,V26,LW,277,278,1,1089,1089,0
+Reference,Retained/S,V26,W,366,278,-88,1078,1084,6
+Reference,Retained/G,V26,LW,271,274,3,1108,1108,0
+Reference,Retained/G,V26,W,361,274,-87,1082,1094,12
+Switch,Full/S,T10 to T26,LW,549,577,28,1516,1518,2
+Switch,Full/S,T10 to T26,W,576,577,1,1498,1499,1
+Switch,Full/G,T10 to T26,LW,558,578,20,1543,1540,-3
+Switch,Full/G,T10 to T26,W,593,578,-15,1539,1538,-1
+Switch,Retained/S,T10 to T26,LW,518,561,43,1127,1130,3
+Switch,Retained/S,T10 to T26,W,562,561,-1,1113,1113,0
+Switch,Retained/G,T10 to T26,LW,511,557,46,1127,1119,-8
+Switch,Retained/G,T10 to T26,W,567,557,-10,1103,1102,-1

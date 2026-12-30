@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.zip
+*.pkl
+*.npy
+*.npz
+/Inputs/
+/Study_Run/
+/Study_Raw/
+/Analysis/data/
+/Analysis/OULAD/
+/Analysis/output/
+/output/

@@ -1,0 +1,17 @@
+﻿Cohort,Design,Joint omissions at M,First LW,First W,First both min,First both max,First either min,First either max
+Full,T10/G,301,10,18,0,10,18,28
+Full,T10/S,297,13,21,0,13,21,34
+Full,T26/G,123,0,1,0,0,1,1
+Full,T26/S,115,0,3,0,0,3,3
+Full,V10/G,473,24,82,0,24,82,106
+Full,V10/S,483,14,80,0,14,80,94
+Full,V26/G,108,1,4,0,1,4,5
+Full,V26/S,92,0,0,0,0,0,0
+Retained,T10/G,235,32,56,0,32,56,88
+Retained,T10/S,252,30,56,0,30,56,86
+Retained,T26/G,157,8,13,0,8,13,21
+Retained,T26/S,145,7,17,0,7,17,24
+Retained,V10/G,356,60,157,0,60,157,217
+Retained,V10/S,358,74,163,0,74,163,237
+Retained,V26/G,155,5,18,0,5,18,23
+Retained,V26/S,164,2,16,0,2,16,18

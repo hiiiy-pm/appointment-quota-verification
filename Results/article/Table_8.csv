@@ -1,0 +1,6 @@
+﻿Turnover,List,Entrants before,Entrants after,Bookings restored,Cases before,Cases after,Gain vs L
+Original,L,0,0,0,1302,1302,0
+Flexible,LW,405,397,13,1352,1353,+51
+Flexible,W,478,459,26,1352,1351,+49
+Fixed,LW,405,405,13,1352,1354,+52
+Fixed,W,405,405,21,1354,1351,+49

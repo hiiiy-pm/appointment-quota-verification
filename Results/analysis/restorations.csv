@@ -1,0 +1,17 @@
+pop,spec,cv,free_LW_lost,LW_entrants,LW_original,free_W_lost,W_entrants,W_original
+all,T10,G,10,8,2,23,7,16
+all,T10,S,13,8,5,26,19,7
+all,T26,G,0,0,0,1,1,0
+all,T26,S,0,0,0,3,1,2
+all,V10,G,24,15,9,93,39,54
+all,V10,S,14,5,9,93,40,53
+all,V26,G,1,0,1,5,4,1
+all,V26,S,0,0,0,2,2,0
+refit,T10,G,32,21,11,74,44,30
+refit,T10,S,30,15,15,68,45,23
+refit,T26,G,8,5,3,22,12,10
+refit,T26,S,7,2,5,21,13,8
+refit,V10,G,60,39,21,198,134,64
+refit,V10,S,74,42,32,205,126,79
+refit,V26,G,5,3,2,25,21,4
+refit,V26,S,2,1,1,20,14,6

@@ -1,0 +1,4 @@
+precision,recorded_lo,recorded_hi,fixed_lo,fixed_hi,joint_lo,joint_hi,max_expand,min_restrict
+Full,140,140,139,170,139,170,0.0,1.0
+3,140,142,139,170,138,173,0.0,1.0
+2,139,143,139,170,132,179,0.0004674761957377,0.995992475599024

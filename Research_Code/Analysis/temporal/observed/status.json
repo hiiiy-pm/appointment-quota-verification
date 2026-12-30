@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "python": "3.13.5",
+  "pandas": "2.3.3",
+  "numpy": "2.3.5",
+  "sklearn": "1.7.2",
+  "missing_registration": 45,
+  "horizon": 120,
+  "landmarks": [
+    20,
+    41
+  ],
+  "design": "two_cutoffs"
+}

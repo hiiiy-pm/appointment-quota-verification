@@ -1,0 +1,17 @@
+design,rule,original_M,open_slots,shortfall,feasible,n,seats,offers,affected,joint,offer_union,offer_joint,add_lost,add_changes,sub_lost,sub_changes,spec,base_cases,both_cases,one_cases,add_gain,add_protection_delta,sub_gain,sub_protection_delta
+membership_only,ranked,106,340,0,True,6803,681,341,167,79,21,6,8,103,19,125,V10,NA,NA,NA,NA,NA,NA,NA
+membership_only,equal,106,340,0,True,6803,681,341,157,55,18,2,8,106,12,106,V10,NA,NA,NA,NA,NA,NA,NA
+membership_only,ranked,93,340,0,True,6803,681,341,166,73,30,10,12,89,28,136,T10,NA,NA,NA,NA,NA,NA,NA
+membership_only,equal,93,340,0,True,6803,681,341,130,56,17,8,12,93,13,93,T10,NA,NA,NA,NA,NA,NA,NA
+membership_only,ranked,170,340,0,True,6803,681,341,236,114,39,8,26,154,21,167,V26,NA,NA,NA,NA,NA,NA,NA
+membership_only,equal,170,340,0,True,6803,681,341,235,105,39,7,26,170,20,170,V26,NA,NA,NA,NA,NA,NA,NA
+membership_only,ranked,140,340,0,True,6803,681,341,202,85,53,18,31,136,40,115,T26,NA,NA,NA,NA,NA,NA,NA
+membership_only,equal,140,340,0,True,6803,681,341,195,85,53,18,31,140,40,140,T26,NA,NA,NA,NA,NA,NA,NA
+annual_A,ranked,208,340,0,True,6803,681,341,278,179,123,67,73,159,117,161,V10,157.0,37.0,28.0,4.0,5.0,2.0,30.0
+annual_A,equal,208,340,0,True,6803,681,341,259,157,111,58,73,208,96,208,V10,157.0,36.0,25.0,10.0,11.0,-3.0,26.0
+annual_A,ranked,200,340,0,True,6803,681,341,314,174,96,44,50,162,90,221,T10,222.0,43.0,48.0,1.0,1.0,-9.0,18.0
+annual_A,equal,200,340,0,True,6803,681,341,260,140,77,38,50,200,65,200,T10,222.0,33.0,37.0,1.0,1.0,-6.0,4.0
+annual_A,ranked,187,340,0,True,6803,681,341,342,158,124,45,58,143,111,220,V26,253.0,46.0,59.0,-13.0,-1.0,-25.0,18.0
+annual_A,equal,187,340,0,True,6803,681,341,260,114,86,32,58,187,60,187,V26,253.0,31.0,43.0,-12.0,0.0,-19.0,-1.0
+annual_A,ranked,204,340,0,True,6803,681,341,335,169,114,44,54,171,104,225,T26,235.0,33.0,46.0,22.0,9.0,12.0,21.0
+annual_A,equal,204,340,0,True,6803,681,341,266,142,86,36,54,204,68,204,T26,235.0,27.0,30.0,19.0,6.0,11.0,9.0

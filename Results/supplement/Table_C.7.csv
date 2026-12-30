@@ -1,0 +1,10 @@
+﻿Rule,Unequal counts,Entrants W/tie/LW,Entrant range,Total W/tie/LW,Total range
+Half M,0,4/0/12,-13 to +7,1/0/15,-37 to +2
+Three quarters M,0,2/1/13,-20 to +4,0/0/16,-47 to -3
+M,0,5/0/11,-23 to +5,2/0/14,-68 to +2
+Exactly 5%,0,6/1/9,-12 to +9,1/1/14,-18 to +1
+At most 5%,0,6/1/9,-12 to +9,1/1/14,-18 to +1
+Exactly 10%,0,3/2/11,-14 to +5,1/0/15,-28 to +6
+At most 10%,4,5/2/9,-14 to +9,1/0/15,-28 to +4
+Exactly 15%,0,1/0/15,-21 to +4,1/0/15,-37 to +5
+At most 15%,7,5/0/11,-21 to +21,0/0/16,-37 to -4

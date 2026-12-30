@@ -1,0 +1,9 @@
+Intake,Places,Exchanges,M,Entry,Cost above,Cost to tie,Cost to reverse,Cost at 100
+February,Local,Local,70,75,4,5,6,inf
+February,Local,Cross,70,75,4,5,6,25
+February,Shared,Local,70,75,4,5,6,inf
+February,Shared,Cross,70,75,4,5,6,28
+October,Local,Local,137,151,13,14,15,--
+October,Local,Cross,137,151,13,14,15,--
+October,Shared,Local,137,158,23,24,25,--
+October,Shared,Cross,137,158,23,24,25,--

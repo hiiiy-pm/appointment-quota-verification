@@ -1,0 +1,7 @@
+design,rule,settings,min_students,max_students,min_cases,max_cases
+reference,as_ranked,16,125,572,41,154
+reference,matched_100,16,92,483,31,119
+reference,at_most_5pct_seats,16,29,62,1,19
+shuffled,as_ranked,40,264,573,75,147
+shuffled,matched_100,40,221,490,57,127
+shuffled,at_most_5pct_seats,40,28,66,2,15

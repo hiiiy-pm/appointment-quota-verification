@@ -1,0 +1,17 @@
+registration,sample,spec,rule,entrants_min,entrants_max,entrants_positive,total_min,total_max,total_positive,omitted_min,omitted_max,omitted_positive
+T10,all,G,as_ranked,9,10,200,-16,-13,0,342,343,200
+T10,all,G,matched_100,-9,-8,0,-17,-16,0,313,315,200
+T10,all,S,as_ranked,11,11,200,-12,-12,0,357,357,200
+T10,all,S,matched_100,-7,-6,0,-12,-11,0,328,328,200
+T10,refit,G,as_ranked,17,17,200,-23,-23,0,288,288,200
+T10,refit,G,matched_100,-17,-17,0,-19,-19,0,243,243,200
+T10,refit,S,as_ranked,8,8,200,-25,-25,0,316,316,200
+T10,refit,S,matched_100,-23,-23,0,-31,-31,0,277,277,200
+none,all,G,as_ranked,-106,-66,0,-265,-213,0,1107,1153,200
+none,all,G,matched_100,-145,-99,0,-179,-132,0,1038,1087,200
+none,all,S,as_ranked,-92,-50,0,-248,-201,0,1072,1120,200
+none,all,S,matched_100,-130,-87,0,-161,-119,0,1016,1059,200
+none,refit,G,as_ranked,-124,-86,0,-186,-150,0,1045,1092,200
+none,refit,G,matched_100,-155,-117,0,-176,-141,0,987,1026,200
+none,refit,S,as_ranked,-161,-127,0,-219,-190,0,1465,1483,200
+none,refit,S,matched_100,-195,-153,0,-209,-165,0,1368,1380,200

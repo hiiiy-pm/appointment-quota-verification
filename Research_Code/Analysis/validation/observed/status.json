@@ -1,0 +1,16 @@
+{
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "scipy": "1.16.3"
+  },
+  "complete": true,
+  "completed": 24,
+  "total": 24,
+  "run_id": "e774d0ec38e41d42d8b4b42debae467f98077bf01bfe7a569ab44eb161025750",
+  "bootstrap": 2000,
+  "reference_discrepancies": 0,
+  "purpose": "aggregate audit only"
+}

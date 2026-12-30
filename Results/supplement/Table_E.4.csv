@@ -1,0 +1,17 @@
+﻿Cohort,Design,Ranked joint,Ranked union,Ranked pct,Equal joint,Equal union,Equal pct
+Full,T10/G,9,24,37.5,8,20,40.0
+Full,T10/S,9,30,30.0,8,26,30.8
+Full,T26/G,0,1,0.0,0,1,0.0
+Full,T26/S,0,3,0.0,0,3,0.0
+Full,V10/G,17,100,17.0,14,92,15.2
+Full,V10/S,9,98,9.2,8,86,9.3
+Full,V26/G,1,5,20.0,1,4,25.0
+Full,V26/S,0,2,0.0,0,0,NA
+Retained,T10/G,24,82,29.3,18,70,25.7
+Retained,T10/S,18,80,22.5,17,69,24.6
+Retained,T26/G,3,27,11.1,1,20,5.0
+Retained,T26/S,4,24,16.7,3,21,14.3
+Retained,V10/G,47,211,22.3,34,183,18.6
+Retained,V10/S,57,222,25.7,45,192,23.4
+Retained,V26/G,3,27,11.1,2,21,9.5
+Retained,V26/S,1,21,4.8,1,17,5.9

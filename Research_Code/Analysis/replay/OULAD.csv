@@ -1,0 +1,7 @@
+design,rule,original_M,open_slots,shortfall,feasible,n,seats,offers,affected,joint,offer_union,offer_joint,base_cases,both_cases,one_cases,add_lost,add_changes,add_gain,add_protection_delta,sub_lost,sub_changes,sub_gain,sub_protection_delta,term
+UK,ranked,182,172,10,True,3432,344,172,283,164,132,61,67,25,24,69,121.0,5.0,-3.0,124,150.0,17.0,-9.0,B
+UK,equal,182,172,10,False,3432,344,172,236,128,102,47,67,20,23,69,NA,NA,NA,80,NA,NA,NA,B
+UK,feasible_cap,182,172,10,True,3432,344,172,225,119,96,46,67,20,21,66,172.0,3.0,-4.0,76,172.0,20.0,1.0,B
+UK,ranked,353,340,13,True,6798,680,340,525,318,234,129,196,68,58,142,242.0,9.0,-7.0,221,297.0,-13.0,12.0,J
+UK,equal,353,340,13,False,6798,680,340,436,270,186,112,196,51,45,142,NA,NA,NA,156,NA,NA,NA,J
+UK,feasible_cap,353,340,13,True,6798,680,340,420,260,179,107,196,47,42,136,340.0,4.0,-15.0,150,340.0,-25.0,-27.0,J

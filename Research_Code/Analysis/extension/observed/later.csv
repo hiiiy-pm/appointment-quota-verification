@@ -1,0 +1,5 @@
+spec,n,k,ranked_a,ranked_b,ranked_at_risk,ranked_both_omit,ranked_combined,ranked_disagreements,equal_a,equal_b,equal_at_risk,equal_both_omit,equal_combined,equal_disagreements
+V10,6803,681,106,140,167,79,219,140,106,106,157,55,187,132
+T10,6803,681,93,146,166,73,229,156,93,93,130,56,178,122
+V26,6803,681,170,180,236,114,486,372,170,170,235,105,477,372
+T26,6803,681,147,140,202,85,387,302,140,140,195,85,379,294

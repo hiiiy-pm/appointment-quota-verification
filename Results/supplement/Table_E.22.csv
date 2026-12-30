@@ -1,0 +1,17 @@
+Group,Fields,Register,Replaced,Joint,Affected,L cases,LW gain,Margin
+Full/S,Coverage removed,fixed,0,12,27,1302,58,593
+Full/S,Coverage removed,rebuilt,58,14,31,1303,59,585
+Full/S,Monthly only,fixed,0,494,756,1302,-135,-286
+Full/S,Monthly only,rebuilt,784,542,833,605,125,-147
+Full/G,Coverage removed,fixed,0,9,26,1319,58,589
+Full/G,Coverage removed,rebuilt,57,7,24,1314,59,596
+Full/G,Monthly only,fixed,0,511,780,1319,-157,-303
+Full/G,Monthly only,rebuilt,769,538,821,582,139,-173
+Retained/S,Coverage removed,fixed,0,20,80,997,22,537
+Retained/S,Coverage removed,rebuilt,92,26,81,976,40,530
+Retained/S,Monthly only,fixed,0,541,766,997,-115,-358
+Retained/S,Monthly only,rebuilt,777,576,832,424,90,-622
+Retained/G,Coverage removed,fixed,0,27,86,980,43,545
+Retained/G,Coverage removed,rebuilt,80,21,77,987,37,553
+Retained/G,Monthly only,fixed,0,554,763,980,-106,-362
+Retained/G,Monthly only,rebuilt,759,550,832,427,72,-232

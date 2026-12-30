@@ -1,0 +1,17 @@
+﻿Cohort,Folds,Reg.,Rule,LW changes,W changes,Entrants,Entrant tie range,Total,Total tie range,Jointly omitted (students/cases)
+Full,G,None,Ranked,1186,1435,-99,-106 to -66,-248,-265 to -213,1133/169
+Full,G,None,Equal,1186,1186,-141,-145 to -99,-173,-179 to -132,1069/152
+Full,G,T10,Ranked,417,470,+10,+9 to +10,-14,-16 to -13,342/100
+Full,G,T10,Equal,417,417,-8,-9 to -8,-16,-17 to -16,314/93
+Full,S,None,Ranked,1160,1411,-84,-92 to -50,-232,-248 to -201,1098/183
+Full,S,None,Equal,1160,1160,-129,-130 to -87,-161,-161 to -119,1034/170
+Full,S,T10,Ranked,428,483,+11,+11 to +11,-12,-12 to -12,357/98
+Full,S,T10,Equal,428,428,-7,-7 to -6,-12,-12 to -11,328/89
+Retained,G,None,Ranked,1151,1290,-100,-124 to -86,-165,-186 to -150,1066/169
+Retained,G,None,Equal,1151,1151,-122,-155 to -117,-144,-176 to -141,999/155
+Retained,G,T10,Ranked,366,467,+17,+17 to +17,-23,-23 to -23,288/77
+Retained,G,T10,Equal,366,366,-17,-17 to -17,-19,-19 to -19,243/59
+Retained,S,None,Ranked,1541,1678,-141,-161 to -127,-203,-219 to -190,1469/285
+Retained,S,None,Equal,1541,1541,-175,-195 to -153,-190,-209 to -165,1375/259
+Retained,S,T10,Ranked,389,471,+8,+8 to +8,-25,-25 to -25,316/91
+Retained,S,T10,Equal,389,389,-23,-23 to -23,-31,-31 to -31,277/79

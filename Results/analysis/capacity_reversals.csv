@@ -1,0 +1,17 @@
+capacity,omit,list,settings,reversals
+5,False,LW,16,0
+5,True,LW,8,0
+10,False,LW,16,0
+10,True,LW,8,0
+15,False,LW,16,0
+15,True,LW,8,0
+20,False,LW,16,0
+20,True,LW,8,0
+5,False,W,16,8
+5,True,W,8,3
+10,False,W,16,12
+10,True,W,8,4
+15,False,W,16,7
+15,True,W,8,7
+20,False,W,16,4
+20,True,W,8,4

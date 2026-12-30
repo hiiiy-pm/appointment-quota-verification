@@ -1,0 +1,13 @@
+﻿Sample,Group,Inputs,Students,Cases,O/E,Slope,Brier score
+All,all,Base,20264,3003,1.079,0.759,0.0870
+All,PT,Base,566,166,1.189,0.558,0.1735
+All,FT,Base,19698,2837,1.074,0.765,0.0846
+All,all,Added,20264,3003,1.084,0.773,0.0838
+All,PT,Added,566,166,1.038,0.622,0.1589
+All,FT,Added,19698,2837,1.087,0.779,0.0817
+New folds,all,Base,18371,2306,1.112,0.740,0.0808
+New folds,PT,Base,345,74,1.133,0.413,0.1608
+New folds,FT,Base,18026,2232,1.111,0.749,0.0793
+New folds,all,Added,18371,2306,1.117,0.732,0.0801
+New folds,PT,Added,345,74,1.028,0.452,0.1579
+New folds,FT,Added,18026,2232,1.120,0.740,0.0786

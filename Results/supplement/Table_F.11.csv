@@ -1,0 +1,17 @@
+﻿Design,Fields,Rule,Both,Either,Changed add,Changed sub,Gain add,Gain sub,Delta add,Delta sub
+List,V10,Free,6,21,103,125,NA,NA,NA,NA
+List,V10,Equal,2,18,106,106,NA,NA,NA,NA
+List,T10,Free,10,30,89,136,NA,NA,NA,NA
+List,T10,Equal,8,17,93,93,NA,NA,NA,NA
+List,V26,Free,8,39,154,167,NA,NA,NA,NA
+List,V26,Equal,7,39,170,170,NA,NA,NA,NA
+List,T26,Free,18,53,136,115,NA,NA,NA,NA
+List,T26,Equal,18,53,140,140,NA,NA,NA,NA
+A,V10,Free,67,123,159,161,4,2,5,30
+A,V10,Equal,58,111,208,208,10,-3,11,26
+A,T10,Free,44,96,162,221,1,-9,1,18
+A,T10,Equal,38,77,200,200,1,-6,1,4
+A,V26,Free,45,124,143,220,-13,-25,-1,18
+A,V26,Equal,32,86,187,187,-12,-19,0,-1
+A,T26,Free,44,114,171,225,22,12,9,21
+A,T26,Equal,36,86,204,204,19,11,6,9

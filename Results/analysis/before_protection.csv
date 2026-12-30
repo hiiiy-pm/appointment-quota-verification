@@ -1,0 +1,17 @@
+pop,spec,cv,LW_lost,LW_change,W_lost,W_change
+all,V10,G,24,2,82,23
+all,V10,S,14,3,80,26
+all,T10,G,10,-3,18,-3
+all,T10,S,13,2,21,-3
+all,V26,G,1,-1,4,1
+all,V26,S,0,0,0,0
+all,T26,G,0,0,1,1
+all,T26,S,0,0,3,0
+refit,V10,G,60,-5,157,28
+refit,V10,S,74,-6,163,32
+refit,T10,G,32,-2,56,1
+refit,T10,S,30,1,56,6
+refit,V26,G,5,3,18,-5
+refit,V26,S,2,-1,16,4
+refit,T26,G,8,0,13,1
+refit,T26,S,7,-1,17,6

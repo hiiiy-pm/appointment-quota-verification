@@ -1,0 +1,17 @@
+pop,spec,cv,shared_cases,wifi_exclusive_cases,combined_exclusive_cases,either_exclusive_cases,net_cases,exclusive_students
+all,V10,G,1255,68,109,177,41,522
+all,V10,S,1260,58,116,174,58,522
+all,T10,G,1273,86,95,181,9,518
+all,T10,S,1277,75,75,150,0,484
+all,V26,G,1439,60,88,148,28,408
+all,V26,S,1443,64,83,147,19,398
+all,T26,G,1453,80,85,165,5,414
+all,T26,S,1421,82,99,181,17,450
+refit,V10,G,814,74,148,222,74,866
+refit,V10,S,808,67,158,225,91,856
+refit,T10,G,911,83,116,199,33,630
+refit,T10,S,908,82,99,181,17,658
+refit,V26,G,990,81,115,196,34,714
+refit,V26,S,997,72,93,165,21,660
+refit,T26,G,1022,80,102,182,22,616
+refit,T26,S,1021,89,111,200,22,596

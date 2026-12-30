@@ -1,0 +1,11 @@
+test,quantity,value
+cap,completions,64451
+cap,systems,4200
+cap,would_underfill_if_uncapped,3464
+cap,common_nonempty,1760
+certificate,feasible_tests,2323
+four_pools,initial,240
+four_pools,abovegap,32
+four_pools,swaps,430
+four_pools,positive,313
+four_pools,unreachable,808

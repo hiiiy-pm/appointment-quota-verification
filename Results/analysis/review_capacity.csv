@@ -1,0 +1,5 @@
+task,budget,insufficient,sufficient,unresolved,fit_after_linkage
+original,600,4,6,6,12
+original,800,0,12,4,12
+combined,600,12,2,2,4
+combined,800,4,4,8,5

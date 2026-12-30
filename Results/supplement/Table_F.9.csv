@@ -1,0 +1,7 @@
+﻿Scenario,Booked pct,Holders,Priority,Alternative,Target,Priority shift,Alternative shift,Reversal
+Primary,6,1103,345,361,368,+23,+7,No
+Primary,7,1286,308,361,368,+60,+7,No
+Primary,8,1470,251,361,368,+117,+7,No
+Historical,6,1103,359,380,368,+9,-12,Yes
+Historical,7,1286,316,380,368,+52,-12,Yes
+Historical,8,1470,250,368,368,+118,0,No

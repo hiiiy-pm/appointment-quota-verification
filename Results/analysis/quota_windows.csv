@@ -1,0 +1,7 @@
+term,rule,first,last,count,low,high,both,easier,equal,harder,last_easier,first_harder
+B,uniform,15,98,84,41,97,57,24,0,33,64,65
+B,active_x2,15,98,84,41,97,57,24,0,33,64,65
+B,inactive_x2,15,98,84,41,97,57,24,0,33,64,65
+J,uniform,31,197,167,100,195,96,33,0,63,132,133
+J,active_x2,31,197,167,100,195,96,34,0,62,133,134
+J,inactive_x2,31,197,167,100,195,96,31,1,64,130,132

@@ -1,0 +1,7 @@
+﻿Test,Fields,LW vs W (LW only),LW vs W (W only),LW vs L (LW only),LW vs L (L only),W vs L (W only),W vs L (L only)
+Programme,V10,106,61,329,142,352,210
+Programme,V26,72,57,68,55,73,75
+Year (A),V10,47,20,40,41,33,61
+Year (A),T10,61,34,47,47,60,87
+Year (A),V26,75,44,42,54,54,97
+Year (A),T26,61,39,53,40,63,72

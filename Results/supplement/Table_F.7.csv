@@ -1,0 +1,4 @@
+﻿Scenario,Settings,Both,Joint nonzero,Joint median pct,Changed,Up,Down,Same cases,Reverse at 6 pct,Reverse at 7 pct,Reverse at 8 pct
+Primary,16,16,13,0.66,28,13,6,9,0,4,0
+Historical,16,16,12,0.66,28,15,5,8,1,5,0
+Omitted,12,12,9,0.66,21,9,5,7,0,4,0

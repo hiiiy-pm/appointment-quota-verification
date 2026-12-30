@@ -1,0 +1,9 @@
+﻿Group,List,Free new,Fixed new,Shift,Free cases,Fixed cases,Case diff.
+Full/S,LW,549,577,+28,1516,1518,+2
+Full/S,W,576,577,+1,1498,1499,+1
+Full/G,LW,558,578,+20,1543,1540,-3
+Full/G,W,593,578,-15,1539,1538,-1
+Retained/S,LW,518,561,+43,1127,1130,+3
+Retained/S,W,562,561,-1,1113,1113,0
+Retained/G,LW,511,557,+46,1127,1119,-8
+Retained/G,W,567,557,-10,1103,1102,-1

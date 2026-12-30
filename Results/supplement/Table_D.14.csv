@@ -1,0 +1,17 @@
+﻿Cohort,Design,Selected by L,Selected by all three,L missed by LW,L missed by W,L missed by both (min),L missed by both (max),L missed by both (observed),L missed by both (% of L cases)
+Full,V10/G,1194,916,183,249,140,183,154,12.9
+Full,V10/S,1183,909,170,239,123,170,135,11.4
+Full,T10/G,1319,1129,136,155,60,136,101,7.7
+Full,T10/S,1302,1129,121,151,76,121,99,7.6
+Full,V26/G,1520,1415,53,93,5,53,41,2.7
+Full,V26/S,1516,1405,58,97,14,58,44,2.9
+Full,T26/G,1546,1416,81,107,22,81,58,3.8
+Full,T26/S,1520,1387,78,109,10,78,54,3.6
+Retained,V10/G,868,614,128,241,93,128,115,13.2
+Retained,V10/S,845,606,114,220,62,114,95,11.2
+Retained,T10/G,980,818,87,137,21,87,62,6.3
+Retained,T10/S,997,823,110,153,54,110,89,8.9
+Retained,V26/G,1109,961,78,121,6,78,51,4.6
+Retained,V26/S,1084,956,68,108,15,68,48,4.4
+Retained,T26/G,1118,975,87,113,11,87,57,5.1
+Retained,T26/S,1130,992,78,112,1,78,52,4.6
